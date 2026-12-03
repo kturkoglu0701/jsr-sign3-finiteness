@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below. Preprint, not peer reviewed."
+title: "The finiteness property for pairs of 3x3 sign matrices"
+type: article
+authors:
+  - family-names: Turkoglu
+    given-names: Kamran
+  - name: "Claude (Anthropic)"
+year: 2026
+url: "https://github.com/kturkoglu0701/jsr-sign3-finiteness"
